@@ -1,0 +1,12 @@
+name = "fadia-nova-api"
+main = "src/index.js"
+compatibility_date = "2026-12-14"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "fadia_nova"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+
+[[r2_buckets]]
+binding = "RECEIPTS"
+bucket_name = "fadia-nova-receipts"
